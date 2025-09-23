@@ -49,7 +49,7 @@ function Contact() {
           <img src="/tree.png" alt="tree" className="w-80"/>
         </div>
         <div className="col-md-7 p-4 p-md-5 align-content-center">
-          <h2 className="mb-4 mb-md-5 loratitle fs-10 text-center text-md-start">
+          <h2 className="mb-4 mb-md-5 loratitle fs-10 text-center text-md-start text-danger">
             CONTACT
           </h2>
           <form onSubmit={handleSubmit}>
@@ -114,3 +114,4 @@ function Contact() {
 }
 
 export default Contact;
+
