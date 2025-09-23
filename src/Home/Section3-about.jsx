@@ -1,3 +1,10 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faTags,
+  faRankingStar,
+  faTruck,
+} from "@fortawesome/free-solid-svg-icons";
+
 function Section3() {
   return (
     <section className="section-2 my-4 py-5">
@@ -6,7 +13,7 @@ function Section3() {
         <div className="row justify-content-around">
           <div className="col-12 col-md-4 mb-3 d-flex justify-content-center">
             <div className="card p-2 w-100">
-              <i className="fa-solid fa-tags fs-2 text-center mt-2"></i>
+              <FontAwesomeIcon icon={faTags} size="2x" className="mt-2" />
               <div className="card-body text-center">
                 <h5 className="card-title">Our prices are affordable</h5>
                 <p className="card-text">
@@ -19,7 +26,11 @@ function Section3() {
 
           <div className="col-12 col-md-4 mb-3 d-flex justify-content-center">
             <div className="card p-2 w-100">
-              <i className="fa-solid fa-ranking-star fs-2 text-center mt-2"></i>
+              <FontAwesomeIcon
+                icon={faRankingStar}
+                size="2x"
+                className="mt-2"
+              />
               <div className="card-body text-center">
                 <h5 className="card-title">Top rated services</h5>
                 <p className="card-text">
@@ -32,7 +43,7 @@ function Section3() {
 
           <div className="col-12 col-md-4 mb-3 d-flex justify-content-center">
             <div className="card p-2 w-100">
-              <i className="fa-solid fa-truck fs-2 text-center mt-2"></i>
+              <FontAwesomeIcon icon={faTruck} size="2x" className="mt-2" />
               <div className="card-body text-center">
                 <h5 className="card-title">Fast delivery</h5>
                 <p className="card-text">
