@@ -43,13 +43,13 @@ function Contact() {
   };
 
   return (
-    <div className="container header-shift d-flex justify-content-center align-items-center vh-100 my-4">
-      <div className="row contact-box w-100 w-md-75 px-3 px-md-0">
+    <div className="container header-shift d-flex justify-content-center align-items-center my-4">
+      <div className="row contact-box w-80 w-md-75 p-3 px-md-0">
         <div className="col-md-5 contact-left d-none d-md-block">
-          <img src="/tree.png" alt="tree" className="img-fluid" />
+          <img src="/tree.png" alt="tree" className="w-80"/>
         </div>
         <div className="col-md-7 p-4 p-md-5 align-content-center">
-          <h2 className="mb-4 mb-md-5 fw-bold loratitle fs-4 text-center text-md-start">
+          <h2 className="mb-4 mb-md-5 loratitle fs-10 text-center text-md-start">
             CONTACT
           </h2>
           <form onSubmit={handleSubmit}>
